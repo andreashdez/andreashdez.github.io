@@ -83,6 +83,28 @@ h2 {
   color: light-dark(var(--muted-text-color-light), var(--muted-text-color-dark));
 }
 
+.latest {
+  margin: 1.5em 0 0;
+  line-height: 1.5;
+}
+
+.latest a {
+  color: inherit;
+  text-decoration-color: var(--color3);
+  text-decoration-thickness: 0.1em;
+  text-underline-offset: 0.2em;
+}
+
+.latest a:hover {
+  text-decoration-color: currentcolor;
+}
+
+.latest a:focus-visible {
+  outline: 2px solid var(--color2);
+  outline: 2px solid light-dark(var(--color2), var(--color4));
+  outline-offset: 3px;
+}
+
 .site-nav {
   display: flex;
   align-items: center;
